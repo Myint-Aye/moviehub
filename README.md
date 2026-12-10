@@ -7,9 +7,9 @@ Kuka tahansa voi selata elokuvia ja niiden tietoja (genre, vuosi, ohjaaja, arvos
 ## Kuvakaappaukset
 
 <!-- Lisää kuvat screenshots-kansioon ja korjaa tiedostonimet -->
-![Etusivu](screenshots/etusivu.png)
-![Elokuvan sivu](screenshots/elokuva.png)
-![Lisää elokuva](screenshots/lisaa.png)
+![Etusivu](Screenshots/etusivu.png)
+![Elokuvan sivu](Screenshots/elokuva.png)
+![Lisää elokuva](Screenshots/lisaa.png)
 
 ## Tekniikat
 
